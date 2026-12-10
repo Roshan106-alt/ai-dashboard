@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_update": "2026-12-09T19:50:30.092599Z",
+    "last_update": "2026-12-10T21:48:52.935430Z",
     "frequency_last_run": {
-      "daily": "2026-12-09T19:50:30.092556Z",
+      "daily": "2026-12-10T21:48:52.935384Z",
       "weekly": "2026-12-07T17:39:05.499846Z",
       "monthly": "2026-12-02T00:38:00.511754Z",
       "quarterly": "2026-10-01T12:09:47.745382Z"
@@ -10,58 +10,58 @@
   },
   "kpis": {
     "google_trends_ai": {
-      "value": 24,
+      "value": 17,
       "unit": "index (0-100)",
-      "timestamp": "2026-12-09T19:50:26.695081Z",
+      "timestamp": "2026-12-10T21:48:50.543838Z",
       "change_pct": null,
       "status": "ok"
     },
     "stock_nvda": {
-      "value": 131.07,
+      "value": 125.57,
       "unit": "USD",
-      "timestamp": "2026-12-09T19:50:29.043903Z",
-      "change_pct": 1.01,
+      "timestamp": "2026-12-10T21:48:52.252409Z",
+      "change_pct": -8.28,
       "status": "ok"
     },
     "stock_msft": {
-      "value": 455.43,
+      "value": 441.6,
       "unit": "USD",
-      "timestamp": "2026-12-09T19:50:29.043924Z",
-      "change_pct": -3.17,
+      "timestamp": "2026-12-10T21:48:52.252430Z",
+      "change_pct": -3.72,
       "status": "ok"
     },
     "stock_googl": {
-      "value": 280.31,
+      "value": 271.98,
       "unit": "USD",
-      "timestamp": "2026-12-09T19:50:29.043931Z",
-      "change_pct": -1.26,
+      "timestamp": "2026-12-10T21:48:52.252436Z",
+      "change_pct": -4.58,
       "status": "ok"
     },
     "stock_meta": {
-      "value": 646.59,
+      "value": 649.34,
       "unit": "USD",
-      "timestamp": "2026-12-09T19:50:29.043937Z",
-      "change_pct": -1.16,
+      "timestamp": "2026-12-10T21:48:52.252442Z",
+      "change_pct": -0.56,
       "status": "ok"
     },
     "stock_amzn": {
-      "value": 255.91,
+      "value": 249.89,
       "unit": "USD",
-      "timestamp": "2026-12-09T19:50:29.043941Z",
-      "change_pct": -0.86,
+      "timestamp": "2026-12-10T21:48:52.252446Z",
+      "change_pct": -3.18,
       "status": "ok"
     },
     "api_pricing_snapshot": {
       "value": "OpenAI \u00b7 Anthropic \u00b7 Google",
       "unit": "",
-      "timestamp": "2026-12-09T19:50:29.753516Z",
+      "timestamp": "2026-12-10T21:48:52.558589Z",
       "change_pct": null,
       "status": "ok"
     },
     "aa_inference_speed_tps": {
       "value": null,
       "unit": "tokens/sec",
-      "timestamp": "2026-12-09T19:50:30.092533Z",
+      "timestamp": "2026-12-10T21:48:52.935342Z",
       "change_pct": null,
       "status": "ok"
     },
@@ -208,24 +208,24 @@
       "status": "ok"
     },
     "stock_smci": {
-      "value": 23.26,
+      "value": 22.37,
       "unit": "USD",
-      "timestamp": "2026-12-09T19:50:29.043946Z",
-      "change_pct": 2.42,
+      "timestamp": "2026-12-10T21:48:52.252450Z",
+      "change_pct": -8.06,
       "status": "ok"
     },
     "stock_dell": {
-      "value": 351.83,
+      "value": 329.99,
       "unit": "USD",
-      "timestamp": "2026-12-09T19:50:29.043951Z",
-      "change_pct": 4.26,
+      "timestamp": "2026-12-10T21:48:52.252455Z",
+      "change_pct": -8.59,
       "status": "ok"
     },
     "stock_hpe": {
-      "value": 47.46,
+      "value": 43.76,
       "unit": "USD",
-      "timestamp": "2026-12-09T19:50:29.043958Z",
-      "change_pct": 0.81,
+      "timestamp": "2026-12-10T21:48:52.252462Z",
+      "change_pct": -8.93,
       "status": "ok"
     }
   },
