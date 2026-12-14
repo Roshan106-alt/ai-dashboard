@@ -1,9 +1,9 @@
 {
   "meta": {
-    "last_update": "2026-12-13T20:45:45.956859Z",
+    "last_update": "2026-12-14T23:37:39.198886Z",
     "frequency_last_run": {
       "daily": "2026-12-13T20:45:45.956805Z",
-      "weekly": "2026-12-07T17:39:05.499846Z",
+      "weekly": "2026-12-14T23:37:39.198833Z",
       "monthly": "2026-12-02T00:38:00.511754Z",
       "quarterly": "2026-10-01T12:09:47.745382Z"
     }
@@ -73,23 +73,23 @@
       "status": "ok"
     },
     "huggingface_downloads_top20": {
-      "value": 765067513,
+      "value": 790863407,
       "unit": "downloads",
-      "timestamp": "2026-12-07T17:39:04.737550Z",
+      "timestamp": "2026-12-14T23:37:38.707497Z",
       "change_pct": null,
       "status": "ok"
     },
     "ai_job_postings": {
-      "value": 19698,
+      "value": 20001,
       "unit": "postings",
-      "timestamp": "2026-12-07T17:39:05.296727Z",
+      "timestamp": "2026-12-14T23:37:38.997975Z",
       "change_pct": null,
       "status": "ok"
     },
     "openrouter_throughput_status": {
       "value": "live",
       "unit": "",
-      "timestamp": "2026-12-07T17:39:05.499835Z",
+      "timestamp": "2026-12-14T23:37:39.198818Z",
       "change_pct": null,
       "status": "ok"
     },
@@ -230,11 +230,6 @@
     }
   },
   "errors": [
-    {
-      "kpi": "google_trends_ai",
-      "error": "Failed to fetch (pytrends error)",
-      "timestamp": "2026-10-05T13:20:07.588752Z"
-    },
     {
       "kpi": "api_pricing_snapshot",
       "error": "Failed to fetch",
@@ -479,6 +474,11 @@
       "kpi": "github_ai_repos",
       "error": "Failed to fetch",
       "timestamp": "2026-12-07T17:39:04.695263Z"
+    },
+    {
+      "kpi": "github_ai_repos",
+      "error": "Failed to fetch",
+      "timestamp": "2026-12-14T23:37:38.572124Z"
     }
   ]
 }
