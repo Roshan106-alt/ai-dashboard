@@ -1,10 +1,10 @@
 {
   "meta": {
-    "last_update": "2026-12-31T13:46:43.243160Z",
+    "last_update": "2027-01-01T14:06:06.130617Z",
     "frequency_last_run": {
       "daily": "2026-12-31T13:46:43.243112Z",
       "weekly": "2026-12-28T14:55:27.961599Z",
-      "monthly": "2026-12-02T00:38:00.511754Z",
+      "monthly": "2027-01-01T14:06:06.130560Z",
       "quarterly": "2026-10-01T12:09:47.745382Z"
     }
   },
@@ -122,23 +122,23 @@
       "status": "ok"
     },
     "fred_semi_index": {
-      "value": 136.2966,
+      "value": 137.2035,
       "unit": "index",
-      "timestamp": "2026-12-02T00:37:59.319284Z",
-      "change_pct": 3.55,
+      "timestamp": "2027-01-01T14:06:04.025202Z",
+      "change_pct": 0.84,
       "status": "ok"
     },
     "api_pricing_log": {
       "value": "OpenAI \u2713  Anthropic \u2713  Google \u2713",
       "unit": "pricing pages",
-      "timestamp": "2026-12-02T00:38:00.273869Z",
+      "timestamp": "2027-01-01T14:06:05.905668Z",
       "change_pct": null,
       "status": "ok"
     },
     "inferencemax_efficiency": {
       "value": "live",
       "unit": "",
-      "timestamp": "2026-12-02T00:38:00.511743Z",
+      "timestamp": "2027-01-01T14:06:06.130547Z",
       "change_pct": null,
       "status": "ok"
     },
@@ -230,11 +230,6 @@
     }
   },
   "errors": [
-    {
-      "kpi": "google_trends_ai",
-      "error": "Failed to fetch (pytrends error)",
-      "timestamp": "2026-10-07T12:29:04.519122Z"
-    },
     {
       "kpi": "api_pricing_snapshot",
       "error": "Failed to fetch",
@@ -479,6 +474,11 @@
       "kpi": "github_ai_repos",
       "error": "Failed to fetch",
       "timestamp": "2026-12-28T14:55:27.478174Z"
+    },
+    {
+      "kpi": "tsmc_revenue",
+      "error": "SEC EDGAR parsing incomplete",
+      "timestamp": "2027-01-01T14:06:03.088300Z"
     }
   ]
 }
