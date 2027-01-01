@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_update": "2027-01-01T14:06:06.130617Z",
+    "last_update": "2027-01-01T14:16:38.192288Z",
     "frequency_last_run": {
       "daily": "2026-12-31T13:46:43.243112Z",
       "weekly": "2026-12-28T14:55:27.961599Z",
       "monthly": "2027-01-01T14:06:06.130560Z",
-      "quarterly": "2026-10-01T12:09:47.745382Z"
+      "quarterly": "2027-01-01T14:16:38.192247Z"
     }
   },
   "kpis": {
@@ -203,7 +203,7 @@
         }
       },
       "unit": "",
-      "timestamp": "2026-10-01T12:09:47.745370Z",
+      "timestamp": "2027-01-01T14:16:38.192235Z",
       "change_pct": null,
       "status": "ok"
     },
@@ -230,26 +230,6 @@
     }
   },
   "errors": [
-    {
-      "kpi": "api_pricing_snapshot",
-      "error": "Failed to fetch",
-      "timestamp": "2026-10-07T12:29:10.670103Z"
-    },
-    {
-      "kpi": "api_pricing_snapshot",
-      "error": "Failed to fetch",
-      "timestamp": "2026-10-08T12:38:42.928774Z"
-    },
-    {
-      "kpi": "api_pricing_snapshot",
-      "error": "Failed to fetch",
-      "timestamp": "2026-10-09T12:26:07.518361Z"
-    },
-    {
-      "kpi": "api_pricing_snapshot",
-      "error": "Failed to fetch",
-      "timestamp": "2026-10-10T11:44:43.067908Z"
-    },
     {
       "kpi": "api_pricing_snapshot",
       "error": "Failed to fetch",
@@ -479,6 +459,26 @@
       "kpi": "tsmc_revenue",
       "error": "SEC EDGAR parsing incomplete",
       "timestamp": "2027-01-01T14:06:03.088300Z"
+    },
+    {
+      "kpi": "hyperscaler_capex_guidance",
+      "error": "SEC EDGAR parsing incomplete",
+      "timestamp": "2027-01-01T14:16:35.054896Z"
+    },
+    {
+      "kpi": "nvidia_dc_revenue",
+      "error": "SEC EDGAR fetch incomplete",
+      "timestamp": "2027-01-01T14:16:38.192208Z"
+    },
+    {
+      "kpi": "hyperscaler_capex_reported",
+      "error": "SEC EDGAR fetch incomplete",
+      "timestamp": "2027-01-01T14:16:38.192223Z"
+    },
+    {
+      "kpi": "cloud_revenue_growth",
+      "error": "SEC EDGAR fetch incomplete",
+      "timestamp": "2027-01-01T14:16:38.192228Z"
     }
   ]
 }
